@@ -1,0 +1,150 @@
+/* ---------- General ---------- */
+
+.rounded-input {
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+}
+
+/* ---------- Navbar / Header ---------- */
+
+.navbar-main {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.navbar-left,
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+/* Page title (Jackets) */
+.page-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 0;
+}
+
+/* ---------- Admin Button ---------- */
+
+.admin-button {
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  background: transparent;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.admin-button:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* ---------- Filters (Flat / Inline Design) ---------- */
+
+.product-filter {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* labels */
+.box-label,
+.price-filter > label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #666;
+  margin-bottom: 2px;
+}
+
+/* select (filter & sort) */
+.collection-sort {
+  display: flex;
+  flex-direction: column;
+}
+
+.collection-sort select {
+  border: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.25);
+  padding: 4px 2px;
+  font-size: 14px;
+  background: transparent;
+  outline: none;
+}
+
+.collection-sort select:focus {
+  border-color: #000;
+}
+
+/* price filter */
+.price-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.price-filter .MuiSlider-root {
+  width: 120px;
+}
+
+.price-value {
+  font-size: 12px;
+  font-weight: 500;
+  color: #444;
+  white-space: nowrap;
+}
+
+
+/* ---------- Product Cards ---------- */
+
+.product-card {
+  border: 1px solid rgba(0, 0, 0, 0.06);
+  border-radius: 8px;
+  padding: 8px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.product-card .counter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  margin-top: 4px;
+}
+
+.counter-amount {
+  min-width: 24px;
+  text-align: center;
+  display: inline-block;
+  font-weight: 600;
+}
+
+/* slightly smaller buttons on product list */
+.product-card .MuiButton-sizeSmall {
+  min-width: 28px;
+  padding: 4px 6px;
+}
