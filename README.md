@@ -148,4 +148,4 @@ Some user routes require a bearer token through the `Authorization` header.
 
 - No automated tests are set up yet.
 - Frontend user/auth pages are not part of the current completion target.
-- GitHub repository setup is still pending.
+- The GitHub repository is already connected; deployment configuration still needs to be completed in the hosting platform.
