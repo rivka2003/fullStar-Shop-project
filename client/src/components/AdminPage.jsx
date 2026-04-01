@@ -84,7 +84,7 @@ export const AdminPage = () => {
   };
 
   const handleDelete = async (p) => {
-    if (!window.confirm("בטוח שברצונך למחוק?")) return;
+    if (!window.confirm("Are you sure you want to delete this product?")) return;
 
     const idToUse = p.id;
     console.log("Attempting to delete product with ID:", idToUse);
